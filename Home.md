@@ -78,7 +78,7 @@ check version using the command ```python --version``` in cmd
     ![Pulling Docker Image](https://github.com/user-attachments/assets/efb02c0a-63a5-47d0-ac1e-5aa37e874e8a)
     ![Verifying Docker Image](https://github.com/user-attachments/assets/9ef7fda1-6202-44fa-8907-9a5b3a9b8072)
 
-    **Endpoint Verification**:
+    **Endpoint Verification**: Pulled mohamaduriyas's image using `docker pull mohamaduriyas/hello-world`
     
 ![image](https://github.com/user-attachments/assets/4afa977e-c5b7-48bf-92e7-1a7487a86fe9)
 ![image](https://github.com/user-attachments/assets/461049eb-2abf-4712-9c55-1b3db9bcb92a)
