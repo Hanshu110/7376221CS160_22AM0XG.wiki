@@ -63,13 +63,15 @@ xiv. docker ps, docker ps -a
 ![image](https://github.com/user-attachments/assets/4355692f-31f3-414d-b88b-c99c845cc4db)
 
 8. Created the docker image
-![image](https://github.com/user-attachments/assets/aed7671d-2ce3-4063-8d6c-cad5c44ade07)
+![image](https://github.com/user-attachments/assets/62f98c75-336d-45a2-b868-51a0db05a5c8)
+
 
 9. Build the docker using  docker **build -t hanish1103k/my-flask-app .**
-![image](https://github.com/user-attachments/assets/7861336d-e7f7-4846-9e6c-e985fee837f4)
+![image](https://github.com/user-attachments/assets/6a3167df-55b2-4321-bed8-0e68b4316968)
+
 
 10. Checked the docker hub for the image
-![image](https://github.com/user-attachments/assets/e6766664-23e1-4d6f-a9df-c0dab10052b8)
+![image](https://github.com/user-attachments/assets/7087a727-a23d-4b7f-9758-a871cc74a7c5)
 
 11. Pulled one of the participant’s docker images and verified it. Using docker pull <username>/<image name>
 ![image](https://github.com/user-attachments/assets/efb02c0a-63a5-47d0-ac1e-5aa37e874e8a)
