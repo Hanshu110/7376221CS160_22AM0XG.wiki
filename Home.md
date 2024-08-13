@@ -219,17 +219,22 @@ This maps port 5000 on your host to port 5000 on the Docker container, allowing 
   ```
 
 
-# Day2
+# Day2 DOCKERIZING THE ML MODEL
 
-#app.py
+# app.py
 
 ![image](https://github.com/user-attachments/assets/91fc97e0-af62-45ae-91b4-757f147ef5ac)
 
-#Dockerfile
+# Dockerfile
 ![image](https://github.com/user-attachments/assets/c05849c9-06e2-4c16-9963-063fcebf45af)
 
-#Build and pushed the Dockerfile
-![image](https://github.com/user-attachments/assets/02400b5f-bfe0-465e-9c79-8d694e328cf7)
-![image](https://github.com/user-attachments/assets/9f3cbcd8-3dc4-481d-a873-c9a85a5c9347)
-![image](https://github.com/user-attachments/assets/3b68fc01-1c9e-4387-a1ef-c233bef7663f)
+# requirements.txt
+![image](https://github.com/user-attachments/assets/24d83b9e-c8d5-4599-8e16-c365b5231b5f)
+
+#Build the Dockerfile
+![image](https://github.com/user-attachments/assets/556c6470-f662-49ba-b52f-53c0bc2dee6e)
+![image](https://github.com/user-attachments/assets/560a8a6b-8657-471d-b2ae-f513edaf2af1)
+
+
+# DOCKER my-python-app result
 ![image](https://github.com/user-attachments/assets/d75cc5bf-e174-4aab-8f20-91776ac02f40)
