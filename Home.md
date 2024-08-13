@@ -1,83 +1,171 @@
-# FLASK HELLO WORLD IN DOCKER
+# Flask Hello World in Docker
 
+## 1. Docker Setup
 
-1. Created an account in Docker Hub(Username hanish1103k)
+1. **Docker Hub Account**: Created an account on Docker Hub with the username `hanish1103k`.
 
-2. Installed Docker Desktop
+2. **Docker Desktop Installation**: Installed Docker Desktop on the local machine.
 
-![image](https://github.com/user-attachments/assets/d7afe689-65d2-4fb2-b977-23f621d4b166)
+   ![Docker Desktop Installation](https://github.com/user-attachments/assets/d7afe689-65d2-4fb2-b977-23f621d4b166)
 
-3. Installed the 3.12.5 version of python
+3. **Python Installation**: Installed Python version 3.12.5.
 
-4. Commands of docker
+4. **Docker Commands Overview**:
+   
+   - `docker version`: Check Docker version.
+     ![Docker Version](https://github.com/user-attachments/assets/413c2e54-bdc2-4b5a-9266-b534e1c96df5)
+   
+   - `docker info`: Display system-wide information about Docker.
+     ![Docker Info](https://github.com/user-attachments/assets/8ce6f9b5-0ded-473d-8c01-43a203b0573a)
+   
+   - `docker --help`: Show help information about Docker commands.
+     ![Docker Help](https://github.com/user-attachments/assets/f212fc2a-ad66-4295-822b-24db25310059)
+   
+   - `docker login` / `docker logout`: Authenticate and log out from Docker Hub.
+   
+   - `docker search <image name>`: Search for images on Docker Hub.
+   
+   - `docker images`: List all Docker images on the local machine.
+   
+   - `docker pull <name of the image>`: Download an image from Docker Hub.
+   
+   - `docker push`: Upload an image to Docker Hub.
+   
+   - `docker stop`, `docker restart`: Manage container states.
+   
+   - `docker logs`: View logs from a container.
+   
+   - `docker run -itd`, `docker build -t`, `docker run -p <port name>`, `docker container logs`, `docker push`: Various commands to manage containers and images.
+   
+   - Dockerfile Instructions: `FROM`, `RUN`, `LABEL`, `COPY`, `CMD`, `WORKDIR`, `MAINTAINER`.
 
-i. docker version
-![image](https://github.com/user-attachments/assets/413c2e54-bdc2-4b5a-9266-b534e1c96df5)
+   - `docker ps`, `docker ps -a`: List running and all containers.
 
-ii. docker info
+## 2. Flask Application Setup
 
-![image](https://github.com/user-attachments/assets/8ce6f9b5-0ded-473d-8c01-43a203b0573a)
+5. **Flask Application**: Created a simple Flask application to display a "Hello, World!" message using Python in Visual Studio Code.
 
-iii. docker --help
+   ![Flask Application](https://github.com/user-attachments/assets/943c2bf9-aea2-4034-bcf0-032b3bc07efd)
 
-![image](https://github.com/user-attachments/assets/f212fc2a-ad66-4295-822b-24db25310059)
+6. **Running Flask Application**: Executed the Flask application file using `python filename.py`.
 
-![image](https://github.com/user-attachments/assets/9e8d356d-441e-400f-bba8-e11a2130fe0c)
+   ![Running Flask](https://github.com/user-attachments/assets/30c058a2-8ab8-4353-a98d-5b7c78042a8f)
+   ![Flask Output](https://github.com/user-attachments/assets/a5e44387-18c5-407d-a2ac-eb786c3f4f09)
+   ![Flask Console](https://github.com/user-attachments/assets/ab7933f8-99d1-4ce2-83df-b363b7fe9f2d)
 
-![image](https://github.com/user-attachments/assets/44523cb9-0ddf-4d00-a97f-94b5fcf968c8)
+## 3. Dockerizing the Flask Application
 
-iv. docker login
+7. **Dockerfile Creation**: Created a Dockerfile to automate the process of building a Docker image for the Flask application.
 
-v. docker logout
+   ![Dockerfile](https://github.com/user-attachments/assets/4355692f-31f3-414d-b88b-c99c845cc4db)
 
-vi. docker search<image name>
+8. **Building Docker Image**: Built the Docker image using the command `docker build -t hanish1103k/my-flask-app .`.
 
-vii. docker images
+   ![Docker Image Build](https://github.com/user-attachments/assets/62f98c75-336d-45a2-b868-51a0db05a5c8)
 
-viii. docker pull<name of the image>
+9. **Docker Hub Verification**: Verified the Docker image on Docker Hub.
 
-ix. docker push
+   ![Docker Hub Image](https://github.com/user-attachments/assets/7087a727-a23d-4b7f-9758-a871cc74a7c5)
 
-x. docker stop, docker restart
+## 4. Image Verification
 
-xi. docker logs
+10. **Pulling and Verifying Images**: Pulled and verified a participant's Docker image using `docker pull <username>/<image name>`.
 
-xii. docker run -itd
-docker build -t
-docker run -p <port name>
-docker container logs
-docker push
+    ![Pulling Docker Image](https://github.com/user-attachments/assets/efb02c0a-63a5-47d0-ac1e-5aa37e874e8a)
+    ![Verifying Docker Image](https://github.com/user-attachments/assets/9ef7fda1-6202-44fa-8907-9a5b3a9b8072)
 
-xiii. FROM, RUN, LABEL, LOAD, COPY, CMD, WORKDIR, MAINTAINER
+    **Endpoint Verification**:
+    ![Endpoint Details](https://github.com/user-attachments/assets/f4ddc890-868d-42e5-9a35-865639254a38)
 
-xiv. docker ps, docker ps -a
-----------------------------------------
+--------------------------------------------------------------------------------------------------------------------
+setting up a Flask application in Docker.
 
-5. Created a simple flask file for displaying a hello, world message using python in vscode
+### 3. Building the Docker Image
 
-![image](https://github.com/user-attachments/assets/943c2bf9-aea2-4034-bcf0-032b3bc07efd)
+Open a terminal in the directory containing your `Dockerfile` and `filename.py`, and run the following command to build the Docker image:
 
-6. executed the file using python filename.py
-![image](https://github.com/user-attachments/assets/30c058a2-8ab8-4353-a98d-5b7c78042a8f)
-![image](https://github.com/user-attachments/assets/a5e44387-18c5-407d-a2ac-eb786c3f4f09)
-![image](https://github.com/user-attachments/assets/ab7933f8-99d1-4ce2-83df-b363b7fe9f2d)
+```bash
+docker build -t hanish1103k/my-flask-app .
+```
 
-7. Created a DockerFile to automate the manual work
-![image](https://github.com/user-attachments/assets/4355692f-31f3-414d-b88b-c99c845cc4db)
+### 4. Running the Docker Container
 
-8. Created the docker image
-![image](https://github.com/user-attachments/assets/62f98c75-336d-45a2-b868-51a0db05a5c8)
+Run the Docker container with the following command:
 
+```bash
+docker run -p 5000:5000 hanish1103k/my-flask-app
+```
 
-9. Build the docker using  docker **build -t hanish1103k/my-flask-app .**
-![image](https://github.com/user-attachments/assets/6a3167df-55b2-4321-bed8-0e68b4316968)
+This maps port 5000 on your host to port 5000 on the Docker container, allowing you to access the Flask application from your web browser at `http://localhost:5000`.
 
+### 5. Docker Commands Overview
 
-10. Checked the docker hub for the image
-![image](https://github.com/user-attachments/assets/7087a727-a23d-4b7f-9758-a871cc74a7c5)
+- **Check Docker version**:
+  ```bash
+  docker version
+  ```
 
-11. Pulled one of the participant’s docker images and verified it. Using docker pull <username>/<image name>
-![image](https://github.com/user-attachments/assets/efb02c0a-63a5-47d0-ac1e-5aa37e874e8a)
-![image](https://github.com/user-attachments/assets/9ef7fda1-6202-44fa-8907-9a5b3a9b8072)
-/getdetails
-![image](https://github.com/user-attachments/assets/f4ddc890-868d-42e5-9a35-865639254a38)
+- **Display Docker system-wide information**:
+  ```bash
+  docker info
+  ```
+
+- **Log in to Docker Hub**:
+  ```bash
+  docker login
+  ```
+
+- **Log out of Docker Hub**:
+  ```bash
+  docker logout
+  ```
+
+- **List all Docker images**:
+  ```bash
+  docker images
+  ```
+
+- **Pull an image from Docker Hub**:
+  ```bash
+  docker pull <image_name>
+  ```
+
+- **Push an image to Docker Hub**:
+  ```bash
+  docker push <username>/<image_name>
+  ```
+
+- **List running containers**:
+  ```bash
+  docker ps
+  ```
+
+- **List all containers** (including stopped ones):
+  ```bash
+  docker ps -a
+  ```
+
+- **Stop a running container**:
+  ```bash
+  docker stop <container_id>
+  ```
+
+- **Restart a container**:
+  ```bash
+  docker restart <container_id>
+  ```
+
+- **View logs from a container**:
+  ```bash
+  docker logs <container_id>
+  ```
+
+- **Build an image**:
+  ```bash
+  docker build -t <username>/<image_name> .
+  ```
+
+- **Run a container**:
+  ```bash
+  docker run -it -p <host_port>:<container_port> <image_name>
+  ```
