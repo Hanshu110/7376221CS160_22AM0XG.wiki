@@ -76,4 +76,5 @@ xiv. docker ps, docker ps -a
 11. Pulled one of the participant’s docker images and verified it. Using docker pull <username>/<image name>
 ![image](https://github.com/user-attachments/assets/efb02c0a-63a5-47d0-ac1e-5aa37e874e8a)
 ![image](https://github.com/user-attachments/assets/9ef7fda1-6202-44fa-8907-9a5b3a9b8072)
+/getdetails
 ![image](https://github.com/user-attachments/assets/f4ddc890-868d-42e5-9a35-865639254a38)
