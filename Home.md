@@ -323,6 +323,21 @@ To include the 25 Docker CLI commands in your GitHub wiki, you can organize them
   ```
 - Access the application at [http://localhost:5000](http://localhost:5000).
 
+
+### 3.4 Pulled Riyas's Image to my container in docker
+```bash
+docker pull mohamaduriyas/hello-world
+```
+```bash
+docker build mohamaduriyas/hello-world
+```
+```bash
+docker push mohamaduriyas/hello-world
+```
+![image](https://github.com/user-attachments/assets/7e902da6-ac7b-401a-8a13-48631410f356)
+![image](https://github.com/user-attachments/assets/88f43422-6fc1-46da-90ef-ac48f54ef98f)
+![image](https://github.com/user-attachments/assets/1140e686-7589-48f0-95d9-398ee63073d6)
+
 ## 4. Dockerizing the Machine Learning Model
 
 ### 4.1 Machine Learning App Setup
