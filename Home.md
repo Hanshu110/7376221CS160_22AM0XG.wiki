@@ -41,6 +41,9 @@ xi. docker logs
 
 xii. docker run -itd
 
+xiii. FROM, RUN, LABEL, LOAD, COPY, CMD, WORKDIR, MAINTAINER
+
+xiv. docker ps, docker ps -a
 ----------------------------------------
 
 5. Created a simple flask file for displaying a hello, world message using python in vscode
@@ -55,9 +58,13 @@ xii. docker run -itd
 7. Created a DockerFile to automate the manual work
 ![image](https://github.com/user-attachments/assets/5cb81e81-fe71-4085-aec0-56c54dc5f3f6)
 
-8. Build the docker using  docker **build -t hanish1103k/flask-hello-world .**
+8. Created the docker image
+![image](https://github.com/user-attachments/assets/aed7671d-2ce3-4063-8d6c-cad5c44ade07)
+
+9. Build the docker using  docker **build -t hanish1103k/flask-hello-world .**
 ![image](https://github.com/user-attachments/assets/7861336d-e7f7-4846-9e6c-e985fee837f4)
 
-9. Checked the docker hub for the image
+10. Checked the docker hub for the image
 ![image](https://github.com/user-attachments/assets/e6766664-23e1-4d6f-a9df-c0dab10052b8)
 
+11. Pulled one of the participant’s docker images and verified it.
