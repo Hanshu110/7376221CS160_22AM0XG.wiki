@@ -40,6 +40,10 @@ x. docker stop, docker restart
 xi. docker logs
 
 xii. docker run -itd
+docker build -t
+docker run -p <port name>
+docker container logs
+docker push
 
 xiii. FROM, RUN, LABEL, LOAD, COPY, CMD, WORKDIR, MAINTAINER
 
@@ -56,7 +60,7 @@ xiv. docker ps, docker ps -a
 ![image](https://github.com/user-attachments/assets/ab7933f8-99d1-4ce2-83df-b363b7fe9f2d)
 
 7. Created a DockerFile to automate the manual work
-![image](https://github.com/user-attachments/assets/5cb81e81-fe71-4085-aec0-56c54dc5f3f6)
+![image](https://github.com/user-attachments/assets/4355692f-31f3-414d-b88b-c99c845cc4db)
 
 8. Created the docker image
 ![image](https://github.com/user-attachments/assets/aed7671d-2ce3-4063-8d6c-cad5c44ade07)
@@ -67,8 +71,7 @@ xiv. docker ps, docker ps -a
 10. Checked the docker hub for the image
 ![image](https://github.com/user-attachments/assets/e6766664-23e1-4d6f-a9df-c0dab10052b8)
 
-11. Pulled one of the participant’s docker images and verified it. Using docker pull<image name>
-
+11. Pulled one of the participant’s docker images and verified it. Using docker pull <username>/<image name>
 ![image](https://github.com/user-attachments/assets/efb02c0a-63a5-47d0-ac1e-5aa37e874e8a)
 ![image](https://github.com/user-attachments/assets/9ef7fda1-6202-44fa-8907-9a5b3a9b8072)
 ![image](https://github.com/user-attachments/assets/f4ddc890-868d-42e5-9a35-865639254a38)
