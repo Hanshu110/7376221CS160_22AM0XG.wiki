@@ -2,17 +2,18 @@
 
 ## 1. Docker Setup
 
-1. **Docker Hub Account**: Created an account on Docker Hub with the username `hanish1103k`.
+1. **Created accounts in Docker Hub and Linkedin**
 
 2. **Docker Desktop Installation**: Installed Docker Desktop on the local machine.
 
    ![Docker Desktop Installation](https://github.com/user-attachments/assets/d7afe689-65d2-4fb2-b977-23f621d4b166)
 
 3. **Python Installation**: Installed Python version 3.12.5.
+check version using the command ```python --version``` in cmd
 
 4. **Docker Commands Overview**:
    
-   - `docker version`: Check Docker version.
+   - `docker --version`: Check Docker version.
      ![Docker Version](https://github.com/user-attachments/assets/413c2e54-bdc2-4b5a-9266-b534e1c96df5)
    
    - `docker info`: Display system-wide information about Docker.
@@ -23,19 +24,17 @@
    
    - `docker login` / `docker logout`: Authenticate and log out from Docker Hub.
    
-   - `docker search <image name>`: Search for images on Docker Hub.
+   - `docker search nginx`: Search for images on Docker Hub.
    
    - `docker images`: List all Docker images on the local machine.
    
-   - `docker pull <name of the image>`: Download an image from Docker Hub.
+   - `docker pull nginx`: Download the `nginx` image from Docker Hub.
    
-   - `docker push`: Upload an image to Docker Hub.
+   - `docker push <username>/<image_name>`: Upload an image to Docker Hub.
    
-   - `docker stop`, `docker restart`: Manage container states.
+   - `docker stop <container_id>`, `docker restart <container_id>`: Manage container states.
    
-   - `docker logs`: View logs from a container.
-   
-   - `docker run -itd`, `docker build -t`, `docker run -p <port name>`, `docker container logs`, `docker push`: Various commands to manage containers and images.
+   - `docker run -itd nginx`, `docker build -t <username>/<image_name>`, `docker run -p <port_name>`, `docker container logs <container_id>`, `docker push <username>/<image_name>`: Various commands to manage containers and images.
    
    - Dockerfile Instructions: `FROM`, `RUN`, `LABEL`, `COPY`, `CMD`, `WORKDIR`, `MAINTAINER`.
 
@@ -69,7 +68,7 @@
 
 ## 4. Image Verification
 
-10. **Pulling and Verifying Images**: Pulled and verified a participant's Docker image using `docker pull <username>/<image name>`.
+10. **Pulling and Verifying Images**: Pulled and verified a participant's Docker image using `docker pull <username>/<image_name>`.
 
     ![Pulling Docker Image](https://github.com/user-attachments/assets/efb02c0a-63a5-47d0-ac1e-5aa37e874e8a)
     ![Verifying Docker Image](https://github.com/user-attachments/assets/9ef7fda1-6202-44fa-8907-9a5b3a9b8072)
@@ -78,7 +77,6 @@
     ![Endpoint Details](https://github.com/user-attachments/assets/f4ddc890-868d-42e5-9a35-865639254a38)
 
 --------------------------------------------------------------------------------------------------------------------
-setting up a Flask application in Docker.
 
 ### 3. Building the Docker Image
 
@@ -102,7 +100,7 @@ This maps port 5000 on your host to port 5000 on the Docker container, allowing 
 
 - **Check Docker version**:
   ```bash
-  docker version
+  docker --version
   ```
 
 - **Display Docker system-wide information**:
@@ -120,6 +118,11 @@ This maps port 5000 on your host to port 5000 on the Docker container, allowing 
   docker logout
   ```
 
+- **Search for an image**:
+  ```bash
+  docker search nginx
+  ```
+
 - **List all Docker images**:
   ```bash
   docker images
@@ -127,7 +130,12 @@ This maps port 5000 on your host to port 5000 on the Docker container, allowing 
 
 - **Pull an image from Docker Hub**:
   ```bash
-  docker pull <image_name>
+  docker pull nginx
+  ```
+
+- **Remove an image**:
+  ```bash
+  docker rmi <image_name>
   ```
 
 - **Push an image to Docker Hub**:
@@ -155,17 +163,47 @@ This maps port 5000 on your host to port 5000 on the Docker container, allowing 
   docker restart <container_id>
   ```
 
-- **View logs from a container**:
+- **Run a container interactively in detached mode**:
   ```bash
-  docker logs <container_id>
+  docker run -itd nginx
   ```
 
-- **Build an image**:
+- **Run a container on a specific port**:
   ```bash
-  docker build -t <username>/<image_name> .
+  docker run -itd -p 5000:5000 nginx
   ```
 
-- **Run a container**:
+- **Inspect an image**:
   ```bash
-  docker run -it -p <host_port>:<container_port> <image_name>
+  docker inspect <username>/<image_name>
+  ```
+
+- **Execute into a container**:
+  ```bash
+  docker exec -it <container_id> /bin/bash
+  ```
+
+- **Exit from a container**:
+  ```bash
+  exit
+  ```
+
+- **Save an image as a TAR file**:
+  ```bash
+  docker save -o nginx.tar nginx
+  ```
+
+- **Load an image from a TAR file**:
+  ```bash
+  docker load -i nginx.tar
+  ```
+
+- **Rename a container**:
+  ```bash
+  docker rename <old-container-name> <new-container-name>
+  ```
+
+- **Check the history of an image**:
+  ```bash
+  docker history <username>/<image_name>
   ```
