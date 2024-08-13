@@ -244,3 +244,39 @@ This maps port 5000 on your host to port 5000 on the Docker container, allowing 
 
 # DOCKER my-python-app result
 ![image](https://github.com/user-attachments/assets/d75cc5bf-e174-4aab-8f20-91776ac02f40)
+
+# Docker compose of flask application and ML application
+
+1. Directory
+# Here app is the day1 task and final is the day2 task folder respectively
+![image](https://github.com/user-attachments/assets/56a972ee-9967-414d-a67d-91a26e955db5)
+
+2. docker-compose.yml
+Created a docker-compose.yml file in project-root directory with the following content:
+![image](https://github.com/user-attachments/assets/3e58eca6-1457-44b8-b226-a2b2a41f6774)
+
+3. Running the Containers using the cmd `docker-compose up --build`
+![image](https://github.com/user-attachments/assets/a39ef824-95a2-42a9-a4d4-236315d16a54)
+![image](https://github.com/user-attachments/assets/0e8b6898-36bb-4892-9114-9b11f4060e02)
+![image](https://github.com/user-attachments/assets/d5d8e9f8-530d-435a-ba42-9752b035f099)
+
+### 1. Access the Flask App in Your Browser
+The Flask app is running on port 5000, either
+- [http://localhost:5000](http://localhost:5000)
+- [http://127.0.0.1:5000](http://127.0.0.1:5000)
+![image](https://github.com/user-attachments/assets/edd87e9e-5b61-471a-9f15-251383f3602f)
+
+
+### 2. Testing the Additional Route
+route (`/getdetails`)
+![image](https://github.com/user-attachments/assets/ab610cf0-6b2c-4d92-bbbb-6167a9114e87)
+
+- [http://localhost:5000/getdetails](http://localhost:5000/getdetails)
+- [http://127.0.0.1:5000/getdetails](http://127.0.0.1:5000/getdetails)
+
+### 3. Machine Learning App
+![image](https://github.com/user-attachments/assets/f17afd75-9ac1-494f-b087-9dee18b996c8)
+
+
+
+
