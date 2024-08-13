@@ -65,7 +65,7 @@ xiv. docker ps, docker ps -a
 8. Created the docker image
 ![image](https://github.com/user-attachments/assets/aed7671d-2ce3-4063-8d6c-cad5c44ade07)
 
-9. Build the docker using  docker **build -t hanish1103k/flask-hello-world .**
+9. Build the docker using  docker **build -t hanish1103k/my-flask-app .**
 ![image](https://github.com/user-attachments/assets/7861336d-e7f7-4846-9e6c-e985fee837f4)
 
 10. Checked the docker hub for the image
