@@ -217,3 +217,19 @@ This maps port 5000 on your host to port 5000 on the Docker container, allowing 
   ```bash
   docker history <username>/<image_name>
   ```
+
+
+# Day2
+
+#app.py
+
+![image](https://github.com/user-attachments/assets/91fc97e0-af62-45ae-91b4-757f147ef5ac)
+
+#Dockerfile
+![image](https://github.com/user-attachments/assets/c05849c9-06e2-4c16-9963-063fcebf45af)
+
+#Build and pushed the Dockerfile
+![image](https://github.com/user-attachments/assets/02400b5f-bfe0-465e-9c79-8d694e328cf7)
+![image](https://github.com/user-attachments/assets/9f3cbcd8-3dc4-481d-a873-c9a85a5c9347)
+![image](https://github.com/user-attachments/assets/3b68fc01-1c9e-4387-a1ef-c233bef7663f)
+![image](https://github.com/user-attachments/assets/d75cc5bf-e174-4aab-8f20-91776ac02f40)
