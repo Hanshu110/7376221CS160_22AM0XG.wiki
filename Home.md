@@ -80,8 +80,14 @@ check version using the command ```python --version``` in cmd
 
     **Endpoint Verification**: Pulled mohamaduriyas's image using `docker pull mohamaduriyas/hello-world`
     
+![image](https://github.com/user-attachments/assets/4085ec70-d559-4074-b094-4f06eb5630be)
+
 ![image](https://github.com/user-attachments/assets/4afa977e-c5b7-48bf-92e7-1a7487a86fe9)
+
+![image](https://github.com/user-attachments/assets/e8d7a39d-7617-4bdd-86f3-8df9c24b1dfb)
+
 ![image](https://github.com/user-attachments/assets/461049eb-2abf-4712-9c55-1b3db9bcb92a)
+
 ![image](https://github.com/user-attachments/assets/181daff8-a60a-4eaa-9331-493faaf3ab62)
 
 
