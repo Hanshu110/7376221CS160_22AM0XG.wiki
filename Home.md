@@ -71,12 +71,20 @@ check version using the command ```python --version``` in cmd
 ## 4. Image Verification
 
 10. **Pulling and Verifying Images**: Pulled and verified a participant's Docker image using `docker pull <username>/<image_name>`.
+    #Pulled riyas's image
+![image](https://github.com/user-attachments/assets/d8416d68-8077-45d8-b39a-995fe75c6108)
+
 
     ![Pulling Docker Image](https://github.com/user-attachments/assets/efb02c0a-63a5-47d0-ac1e-5aa37e874e8a)
     ![Verifying Docker Image](https://github.com/user-attachments/assets/9ef7fda1-6202-44fa-8907-9a5b3a9b8072)
 
     **Endpoint Verification**:
-    ![Endpoint Details](https://github.com/user-attachments/assets/f4ddc890-868d-42e5-9a35-865639254a38)
+    
+![image](https://github.com/user-attachments/assets/4afa977e-c5b7-48bf-92e7-1a7487a86fe9)
+![image](https://github.com/user-attachments/assets/461049eb-2abf-4712-9c55-1b3db9bcb92a)
+![image](https://github.com/user-attachments/assets/181daff8-a60a-4eaa-9331-493faaf3ab62)
+
+
 
 --------------------------------------------------------------------------------------------------------------------
 
