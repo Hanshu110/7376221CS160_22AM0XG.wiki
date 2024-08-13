@@ -61,6 +61,8 @@ check version using the command ```python --version``` in cmd
 8. **Building Docker Image**: Built the Docker image using the command `docker build -t hanish1103k/my-flask-app .`.
 
    ![Docker Image Build](https://github.com/user-attachments/assets/62f98c75-336d-45a2-b868-51a0db05a5c8)
+![image](https://github.com/user-attachments/assets/312df6e9-2cca-4497-b957-c3a492ce3efd)
+
 
 9. **Docker Hub Verification**: Verified the Docker image on Docker Hub.
 
